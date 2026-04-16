@@ -1,0 +1,283 @@
+/* DARK MODE OVERRIDES */
+html.dark-mode {
+  --navy: #f0f9ff;
+  --blue: #e0f2fe;
+  --light: #1a2332;
+  --white: #0f1419;
+  --gray: #a0aec0;
+  --border: #2d3e52;
+}
+
+html.dark-mode body {
+  background: #0f1419;
+  color: #f0f9ff;
+}
+
+html.dark-mode button {
+  color: inherit !important;
+}
+
+html.dark-mode button:not(.status-paid):not(.status-late):not(.status-partial):not(.status-pending) {
+  color: #f0f9ff;
+}
+
+html.dark-mode input[type="text"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="date"],
+html.dark-mode input[type="number"],
+html.dark-mode textarea,
+html.dark-mode select {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode input::placeholder,
+html.dark-mode textarea::placeholder {
+  color: #64748b !important;
+}
+
+html.dark-mode h1, html.dark-mode h2, html.dark-mode h3, html.dark-mode h4, html.dark-mode h5, html.dark-mode h6 {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode p, html.dark-mode span, html.dark-mode div, html.dark-mode label, html.dark-mode a {
+  color: #f0f9ff;
+}
+
+html.dark-mode .field label {
+  color: #e0f2fe !important;
+}
+
+html.dark-mode .ocard h2 {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .ocard p {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .fcard h3 {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .fcard p {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .dcard h3 {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .dreg {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .dname {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .iitem .lb {
+  color: #a0aec0 !important;
+}
+
+html.dark-mode .iitem .vl {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode small, html.dark-mode strong, html.dark-mode b {
+  color: inherit;
+}
+
+html.dark-mode .rname {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .rnum {
+  color: #60a5fa !important;
+}
+
+html.dark-mode .greet, html.dark-mode .greet-sub {
+  color: #f0f9ff;
+}
+
+html.dark-mode .stitle {
+  color: #f0f9ff;
+}
+
+html.dark-mode .lcard,
+html.dark-mode .fcard,
+html.dark-mode .dcard,
+html.dark-mode .ocard,
+html.dark-mode .rcard,
+html.dark-mode .rem-card {
+  background: #1a2332;
+  border-color: #2d3e52;
+  color: #f0f9ff;
+}
+
+html.dark-mode .ei option {
+  background: #1a2332;
+  color: #f0f9ff;
+}
+
+html.dark-mode .fcard h3, html.dark-mode .dcard h3 {
+  color: #f0f9ff;
+}
+
+html.dark-mode .emi-row-card {
+  background: #1a2332;
+  border-color: #2d3e52;
+  color: #f0f9ff;
+}
+
+html.dark-mode .emi-row-month {
+  color: #f0f9ff;
+}
+
+html.dark-mode .emi-row-num {
+  background: #0f1419;
+  color: #a0aec0;
+}
+
+html.dark-mode .emi-field-lbl {
+  color: #a0aec0;
+}
+
+html.dark-mode .emi-field-val {
+  color: #f0f9ff;
+}
+
+html.dark-mode .status-paid {
+  background: #064e3b;
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+html.dark-mode .status-late {
+  background: #7f1d1d;
+  color: #fca5a5;
+  font-weight: 700;
+}
+
+html.dark-mode .status-partial {
+  background: #713f12;
+  color: #fcd34d;
+  font-weight: 700;
+}
+
+html.dark-mode .status-pending {
+  background: #1e293b;
+  color: #cbd5e1;
+  font-weight: 700;
+}
+
+html.dark-mode .step-l {
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .st-a .step-l {
+  color: #60a5fa !important;
+}
+
+html.dark-mode .st-d .step-l {
+  color: #6ee7b7 !important;
+}
+
+html.dark-mode .st-i .step-l {
+  color: #a0aec0 !important;
+}
+
+html.dark-mode .fsec {
+  color: #60a5fa !important;
+  border-color: #2d3e52 !important;
+}
+
+html.dark-mode .sbadge {
+  color: #fff !important;
+}
+
+html.dark-mode .s-act {
+  background: #064e3b !important;
+  color: #6ee7b7 !important;
+}
+
+html.dark-mode .s-cls {
+  background: #7f1d1d !important;
+  color: #fca5a5 !important;
+}
+
+html.dark-mode .cbadge {
+  background: #242f3f;
+  border-color: #2d3e52;
+  color: #cbd5e1;
+}
+
+html.dark-mode .srow input {
+  background: #0f1419 !important;
+  border-color: #2d3e52 !important;
+  color: #f0f9ff !important;
+}
+
+html.dark-mode .srow input::placeholder {
+  color: #64748b !important;
+}
+
+html.dark-mode .srow input:focus {
+  border-color: var(--accent) !important;
+}
+
+html.dark-mode .tgl input:checked + .tgl-sl {
+  background: #0f6db3;
+}
+
+html.dark-mode .field input,
+html.dark-mode .field textarea,
+html.dark-mode .field select {
+  background: #0f1419;
+  color: #f0f9ff;
+  border-color: #2d3e52;
+}
+
+html.dark-mode .field input::placeholder,
+html.dark-mode .field textarea::placeholder {
+  color: #64748b;
+}
+
+html.dark-mode .field input:focus,
+html.dark-mode .field textarea:focus,
+html.dark-mode .field select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37,99,235,.2);
+}
+
+html.dark-mode .btn-sec {
+  color: #a0aec0;
+  border-color: #2d3e52;
+}
+
+html.dark-mode .btn-sec:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* SELECT/DROPDOWN - DARK MODE */
+html.dark-mode select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0f9ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 10px center !important;
+  background-size: 20px !important;
+  padding-right: 40px !important;
+}
+
+html.dark-mode select option {
+  background: #1a2332;
+  color: #f0f9ff;
+}
+
+html.dark-mode select option:checked {
+  background: #2d3e52;
+  color: #f0f9ff;
+}

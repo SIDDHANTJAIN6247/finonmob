@@ -1,0 +1,66 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0d1b2a;--blue:#0f6db3;--accent:#1e88e5;--sky:#42a5f5;--light:#f5f7fa;--white:#fff;--gray:#64748b;--border:#cbd5e1;--green:#00a86b;--red:#d32f2f}
+body{font-family:'DM Sans',sans-serif;background:var(--light);color:var(--navy);min-height:100vh}
+.hide{display:none!important}
+
+/* DARK MODE */
+html.dark-mode {
+  --navy: #f0f9ff;
+  --blue: #e0f2fe;
+  --light: #1a2332;
+  --white: #0f1419;
+  --gray: #a0aec0;
+  --border: #2d3e52;
+}
+
+html.dark-mode body {
+  background: #0f1419;
+  color: #f0f9ff;
+}
+
+/* FORM INPUTS - DARK MODE */
+html.dark-mode input[type="text"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="date"],
+html.dark-mode input[type="number"],
+html.dark-mode textarea,
+html.dark-mode select {
+  color: #f0f9ff !important;
+  background: #1a2332 !important;
+  border-color: #2d3e52 !important;
+}
+
+html.dark-mode input::placeholder,
+html.dark-mode textarea::placeholder {
+  color: #64748b !important;
+}
+
+html.dark-mode input:focus,
+html.dark-mode textarea:focus,
+html.dark-mode select:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(37,99,235,.2);
+}
+
+/* SELECT/DROPDOWN VISIBILITY - DARK MODE */
+html.dark-mode select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0f9ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 10px center !important;
+  background-size: 20px !important;
+  padding-right: 40px !important;
+}
+
+html.dark-mode select option {
+  background: #1a2332;
+  color: #f0f9ff;
+}
+
+html.dark-mode select option:checked {
+  background: #2d3e52;
+  color: #f0f9ff;
+}

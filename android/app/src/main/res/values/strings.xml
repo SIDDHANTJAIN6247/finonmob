@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AutoFinance</string>
+    <string name="title_activity_main">AutoFinance</string>
+    <string name="package_name">com.autofinance.app</string>
+    <string name="custom_url_scheme">com.autofinance.app</string>
+</resources>
